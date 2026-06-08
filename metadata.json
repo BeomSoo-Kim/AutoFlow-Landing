@@ -1,0 +1,6 @@
+{
+  "name": "AutoFlow",
+  "description": "코딩 없이 10분 만에 구현하는 가장 완벽한 세련된 업무 자동화 정적 사이트 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
